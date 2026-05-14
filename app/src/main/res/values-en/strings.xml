@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Language Changer</string>
+    <string name="title_text">Main Screen</string>
+    <string name="welcome_message">Welcome to the application</string>
+    <string name="button_start">Start</string>
+    <string name="menu_spanish">Spanish</string>
+    <string name="menu_english">English</string>
+    <string name="menu_info">Information</string>
+    <string name="menu_exit">Exit</string>
+    <string name="info_title">App Information</string>
+    <string name="info_message">App Name: Language Changer\nStudent: [Your Name]\nVersion: 1.0</string>
+    <string name="ok">OK</string>
+</resources>
